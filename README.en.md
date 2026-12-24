@@ -31,6 +31,28 @@ python3 escolher.py --rodas --camera --ate 200   # PiCar-X e miniAuto Pro
 python3 -m unittest test_escolher                # Ran 8 tests ... OK
 ```
 
+## How much it costs
+
+The guide and the kit filter are free. You buy the robot: from about US$ 19 to US$ 459.99 (14/11/2026), not including shipping or taxes. On the PiCar-X with DeepSeek, the conversation is billed by usage, on your account. On the other kits, the online AI may also have a cost: check before you buy.
+
+- **🧠 AI:** The guide doesn't require an AI subscription. Reading the page and filtering the kits doesn't use up the limit of any plan.
+- **⚙️ Software, no AI:** The kit filter runs on your computer, with just Python 3. On the PiCar-X, listening (Vosk) and speaking (Piper) also use local programs, with no usage charges.
+- **🔌 External service:** DeepSeek (PiCar-X) charges by usage. ChatGPT (TurboPi), online model (miniAuto Pro), and XiaoZhi server (boards and StackChan): cost not confirmed, check first.
+
+## What’s in the kit
+
+This kit helps you compare 9 robot kits, parts, and voice boards with AI and narrow them down to a short list that fits your budget and your needs before you buy. Here’s what you get:
+
+**The main parts**
+
+- **[Kit filter](escolher.py)**: shows, from cheapest to most expensive, the kits with a microphone and voice that match what you asked for, with price, AI, and link.
+- **[Fact sheet for the 9 kits](dados/produtos.json)**: brings together the approximate price in dollars, wheels, camera, microphone, voice, screen, battery, Wi-Fi, AI, and link for each kit.
+- **[Fact notebook (in Portuguese)](FATOS.md)**: records the prices and sources from the 14/11/2026 research, what has not been confirmed, the precautions, and the suggestion for each use.
+
+**What comes with it**
+
+- **[Filter tests](test_escolher.py)**: checks in 8 tests whether the filter respects wheels, camera, budget, and price order; it does not test the robots.
+
 ## The process, from start to finish
 
 | # | Step | Command | Who |

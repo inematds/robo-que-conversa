@@ -31,6 +31,28 @@ python3 escolher.py --rodas --camera --ate 200   # PiCar-X y miniAuto Pro
 python3 -m unittest test_escolher                # Ran 8 tests ... OK
 ```
 
+## Cuánto cuesta
+
+La guía y el filtro de kits son gratis. El robot lo compras tú: de unos US$ 19 a US$ 459,99 (14/11/2026), sin envío ni impuestos. En el PiCar-X con DeepSeek, la conversación se cobra por uso, en tu cuenta. En los otros kits, la IA en línea también puede tener costo: revísalo antes de comprar.
+
+- **🧠 IA:** La guía no pide suscripción de IA. Leer la página y filtrar los kits no gasta el límite de ningún plan.
+- **⚙️ Programa, sin IA:** El filtro de kits corre en tu computadora, solo con Python 3. En el PiCar-X, escuchar (Vosk) y hablar (Piper) también usan programas locales, sin cobro por uso.
+- **🔌 Servicio externo:** DeepSeek (PiCar-X) cobra por uso. ChatGPT (TurboPi), modelo en línea (miniAuto Pro) y servidor XiaoZhi (placas y StackChan): costo no confirmado, revísalo antes.
+
+## Qué incluye el kit
+
+Este kit te ayuda a comparar 9 kits de robots, piezas y placas de voz con IA y llegar a una lista corta de lo que se ajusta a tu bolsillo y a tu uso, antes de comprar. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Filtro de kits](escolher.py)**: muestra, del más barato al más caro, los kits con micrófono y voz que cumplen con lo que pediste, con precio, IA y enlace.
+- **[Ficha de los 9 kits](dados/produtos.json)**: reúne precio aproximado en dólares, ruedas, cámara, micrófono, voz, pantalla, batería, Wi-Fi, IA y enlace de cada kit.
+- **[Cuaderno de datos (en portugués)](FATOS.md)**: registra precios y fuentes de la investigación del 14/11/2026, lo que no fue confirmado, los cuidados y la sugerencia según el uso.
+
+**Qué viene incluido**
+
+- **[Pruebas del filtro](test_escolher.py)**: comprueba en 8 pruebas si el filtro respeta ruedas, cámara, presupuesto y orden de precio; no prueba los robots.
+
 ## El proceso, de principio a fin
 
 | # | Paso | Comando | Quién |

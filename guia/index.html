@@ -140,7 +140,7 @@
   .techhead h2{font-family:Sora;margin:.3em 0 0;font-size:clamp(1.5rem,3.4vw,2.1rem)}
   .techhead .sub{color:var(--mut);margin:.6em 0 1em;max-width:66ch}
   .techzone{background:var(--bg2)}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -182,7 +182,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">Em resumo</span>
+  <span class="kicker chip">Para que serve este kit</span>
   <p>Este guia é uma <strong>pesquisa de compra</strong> para quem quer um robô que conversa com as pessoas usando inteligência artificial (IA). Ele compara 9 kits em três grupos: robôs de mesa que mexem a cabeça, placas com tela para montar um assistente de voz, e robôs com rodas, câmera, microfone e alto-falante. Para cada um você vê o preço em dólar, o que vem na caixa, se funciona sozinho e qual IA ele usa. Os dados são de 14/11/2026: <strong>nada foi comprado nem testado ainda</strong>, e os preços mudam. É só ler; quem quiser tem um pequeno programa que filtra os kits pelo que você precisa.</p>
   <figure style="margin:26px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Três grupos de kits com IA que ouvem, falam e veem: robô de mesa, placas com tela, robôs com rodas, câmera e sensores, voz com DeepSeek, qual comprar" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
@@ -470,6 +470,49 @@
     <div class="card"><h3>🗂️ dados/produtos.json</h3><p>Os 9 kits com preço em dólar, o que têm (rodas, câmera, microfone, voz, tela, bateria, Wi-Fi), a IA e o link.</p></div>
     <div class="card"><h3>🔎 escolher.py</h3><p>Pergunta o que você precisa (rodas? câmera? pronto? orçamento?) e mostra só os kits que atendem, do mais barato ao mais caro. 8 testes.</p></div>
   </div>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Quanto custa</span>
+<h2>O que é grátis e o que gasta IA</h2>
+<p class="sub">O guia e o filtro de kits são grátis. O robô você compra: de cerca de US$ 19 a US$ 459,99 (14/11/2026), sem frete nem impostos. No PiCar-X com DeepSeek, a conversa é cobrada por uso, na sua conta. Nos outros kits, a IA online também pode ter custo: confira antes de comprar.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>O guia não pede assinatura de IA. Ler a página e filtrar os kits não gasta o limite de nenhum plano.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sem IA</h3><p>O filtro de kits roda no seu computador, só com Python 3. No PiCar-X, ouvir (Vosk) e falar (Piper) também usam programas locais, sem cobrança por uso.</p></div>
+<div class="cu-c"><h3>🔌 Serviço externo</h3><p>DeepSeek (PiCar-X) cobra por uso. ChatGPT (TurboPi), modelo online (miniAuto Pro) e servidor XiaoZhi (placas e StackChan): custo não confirmado, confira antes.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
+<tr><td data-l="Etapa">Ler o guia e comparar os 9 kits</td><td data-l="Quem faz">🙋 você</td><td data-l="O que gasta">grátis</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Filtrar os kits pelo que você precisa</td><td data-l="Quem faz">⚙️ programa no seu computador</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Comprar o kit e as peças que faltam</td><td data-l="Quem faz">🙋 você</td><td data-l="O que gasta">preço do kit, peças, frete e impostos</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Criar a chave da DeepSeek e pôr crédito na conta (só no PiCar-X)</td><td data-l="Quem faz">🙋 você</td><td data-l="O que gasta">crédito na sua conta</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Conversar com o PiCar-X usando a DeepSeek</td><td data-l="Quem faz">🔌 API da DeepSeek</td><td data-l="O que gasta">pode cobrar por uso</td><td data-l="Onde se troca o modelo"><code>model</code></td></tr>
+<tr><td data-l="Etapa">Conversar com os outros kits (TurboPi, miniAuto Pro, StackChan e placas)</td><td data-l="Quem faz">🔌 IA online de cada kit</td><td data-l="O que gasta">custo não confirmado, confira antes de comprar</td><td data-l="Onde se troca o modelo">na configuração do kit, fora deste repositório</td></tr>
+</table></div>
+<p class="cu-n">A opção <code>model</code> fica no exemplo de voz da fabricante, que não vem neste repositório. O PiCar-X também aceita IA local pelo Ollama, sem cobrança por uso. Nenhum kit foi testado ainda.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">O que vem no kit</span>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para você comparar 9 kits de robôs, peças e placas de voz com IA e chegar a uma lista curta do que cabe no seu bolso e no seu uso, antes de comprar. Para isso, você recebe tudo o que está na lista abaixo. O guia e o filtro são grátis (o filtro pede Python 3, programa gratuito); o robô é pago, e o custo da IA online que os kits usam na conversa não foi confirmado: confira antes de comprar.</p>
+<div class="duas">
+<div class="bloco">
+<h3>As peças principais</h3>
+<ul class="lista sim">
+<li><div><strong>Filtro de kits</strong><span>mostra, do mais barato ao mais caro, os kits com microfone e voz que atendem ao que você pediu, com preço, IA e link.</span></div></li>
+<li><div><strong>Ficha dos 9 kits</strong><span>reúne preço aproximado em dólar, rodas, câmera, microfone, voz, tela, bateria, Wi-Fi, IA e link de cada kit.</span></div></li>
+<li><div><strong>Caderno de fatos</strong><span>registra preços e fontes da pesquisa de 14/11/2026, o que não foi confirmado, os cuidados e a sugestão por uso.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Testes do filtro</strong><span>confere em 8 testes se o filtro respeita rodas, câmera, orçamento e ordem de preço; não testa os robôs.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="guia"><div class="wrap">
